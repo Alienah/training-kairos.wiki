@@ -6,3 +6,4 @@ Week 1
 
 Week 2
 * [day 23 04 18. Conceptos de Js](https://github.com/Alienah/training-kairos/wiki/day-23-04-18.)
+* [day 24 04 18. Continuamos con Javascript Allonge](https://github.com/Alienah/training-kairos/wiki/day-24-04-18.-Continuamos-con-Javascript-Allonge)
