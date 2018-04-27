@@ -8,3 +8,4 @@ Week 2
 * [day 23 04 18. Conceptos de Js](https://github.com/Alienah/training-kairos/wiki/day-23-04-18.)
 * [day 24 04 18. Continuamos con Javascript Allonge](https://github.com/Alienah/training-kairos/wiki/day-24-04-18.-Continuamos-con-Javascript-Allonge)
 * [day 25 04 18. Código reutilizable y más Javascript básico](https://github.com/Alienah/training-kairos/wiki/day-25-04-18.--Testing-limpio-y-entendible-y-m%C3%A1s-conceptos-b%C3%A1sicos)
+* [day 26 04 18. I see the light!](https://github.com/Alienah/training-kairos/wiki/day-26-04-18.-I-see-the-light!)
