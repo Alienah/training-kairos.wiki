@@ -13,4 +13,4 @@ Week 2
 * [day 29 04 18. Acercándonos al THIS](https://github.com/Alienah/training-kairos/wiki/day-29-04-18.-Koans-with-%22this%22)
 
 Week 3
-* 
+* [day 30 04 18. THIS,  Deep Copy](https://github.com/Alienah/training-kairos/wiki/day-30-04-18.-THIS,-DeepCopy,)
