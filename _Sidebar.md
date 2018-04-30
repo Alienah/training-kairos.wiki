@@ -11,3 +11,6 @@ Week 2
 * [day 26 04 18. I see the light!](https://github.com/Alienah/training-kairos/wiki/day-26-04-18.-I-see-the-light!)
 * [day 27 04 18. I love koans!](https://github.com/Alienah/training-kairos/wiki/day-27-04-18.-I-love-koans)
 * [day 29 04 18. Acercándonos al THIS](https://github.com/Alienah/training-kairos/wiki/day-29-04-18.-Koans-with-%22this%22)
+
+Week 3
+* 
