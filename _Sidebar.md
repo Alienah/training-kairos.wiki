@@ -14,3 +14,4 @@ Week 2
 
 Week 3
 * [day 30 04 18. THIS,  Deep Copy](https://github.com/Alienah/training-kairos/wiki/day-30-04-18.-THIS,-DeepCopy,)
+* [day 03 05 18. Observer vs Event Bus](https://github.com/Alienah/training-kairos/wiki/day-03-05-18.-Observer-vs-Event-bus)
