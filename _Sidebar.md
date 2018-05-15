@@ -15,6 +15,7 @@ Week 2
 Week 3
 * [day 30 04 18. THIS,  Deep Copy](https://github.com/Alienah/training-kairos/wiki/day-30-04-18.-THIS,-DeepCopy,)
 * [day 03 05 18. Observer vs Event Bus](https://github.com/Alienah/training-kairos/wiki/day-03-05-18.-Observer-vs-Event-bus)
-* [day 04 04 18. Quick ideas](https://github.com/Alienah/training-kairos/wiki/day-05-04-18.-Quick-ideas)
+* [day 04 05 18. Quick ideas](https://github.com/Alienah/training-kairos/wiki/day-05-04-18.-Quick-ideas)
 
 Week 4
+* [day 07 05 18. Un tester por dentro](https://github.com/Alienah/training-kairos/wiki/day-05-07-18.-Las-tripas-de-los-testers.)
