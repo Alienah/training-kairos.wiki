@@ -5,7 +5,7 @@ Week 1
 * [day 20 04 18. Javascript Allonge y comparación de expresiones](https://github.com/Alienah/training-kairos/wiki/day-20-04-18.-Javascript-Allonge-y-comparaci%C3%B3n-de-expresiones)
 
 Week 2
-* [day 23 04 18. Tipos de datos js, scope y hoisting](https://github.com/Alienah/training-kairos/wiki/day-23-04-18.)
+* [day 23 04 18. Tipos de datos js, scope y hoisting](https://github.com/Alienah/training-kairos/wiki/day-23-04-18.-Tipos-de-datos-js,-closures,-funciones-puras,-scope-y-hoisting)
 * [day 24 04 18. Continuamos con Javascript Allonge](https://github.com/Alienah/training-kairos/wiki/day-24-04-18.-Continuamos-con-Javascript-Allonge)
 * [day 25 04 18. Código reutilizable y más Javascript básico](https://github.com/Alienah/training-kairos/wiki/day-25-04-18.--Testing-limpio-y-entendible-y-m%C3%A1s-conceptos-b%C3%A1sicos)
 * [day 26 04 18. I see the light!](https://github.com/Alienah/training-kairos/wiki/day-26-04-18.-I-see-the-light!)
