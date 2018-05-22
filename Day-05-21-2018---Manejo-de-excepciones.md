@@ -12,7 +12,9 @@ Por ejemplo, tenemos esta función que lanza el error a través del throw:
 
 ![lanzaError definicion](https://github.com/Alienah/training-kairos/blob/master/image/standard/try-catch-throw_lanzaError.png)
 
-Y ahora lo ejecutamos
+Antes de continuar, tenemos que aclarar que en un caso real, no pondríamos el _throw_ ahí, tan expuesto, sino en una condición, ya que si no, siempre se lanzaría el error y no nos serviría para controlar la aplicación. Sin embargo, para entender su funcionamiento, vamos a hacerlo de esta manera para que siempre se lance y veamos hacia dónde va.
+
+Dicho esto, ahora vamos a ejecutar _lanzaError_:
 
 ![lanzaError ejecución](https://github.com/Alienah/training-kairos/blob/master/image/standard/try-catch-throw_lanzaError2.png)
 
