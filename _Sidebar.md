@@ -19,3 +19,6 @@ Week 3
 
 Week 4
 * [day 07 05 18. Un tester por dentro](https://github.com/Alienah/training-kairos/wiki/day-05-07-18.-Las-tripas-de-los-testers.)
+
+Week 6
+* [day 21 05 18. La asincronía y los test con DOM](https://github.com/Alienah/training-kairos/wiki/Day-05-21-2018---La-asincron%C3%ADa-y-los-test-con-DOM)
