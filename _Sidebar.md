@@ -23,3 +23,6 @@ Week 4
 Week 6
 * [day 21 05 18. La asincronía y los test con DOM](https://github.com/Alienah/training-kairos/wiki/Day-05-21-2018---La-asincron%C3%ADa-y-los-test-con-DOM)
 * [day 22 05 18. Manejo de excepciones en js](https://github.com/Alienah/training-kairos/wiki/Day-05-21-2018---Manejo-de-excepciones)
+
+Week 7
+* [day 28 05 18. Sincronía y asincronía](https://github.com/Alienah/training-kairos/wiki/Day-05-28-2018---Sincron%C3%ADa-y-Asincron%C3%ADa)
