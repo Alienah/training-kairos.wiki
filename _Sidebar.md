@@ -26,3 +26,4 @@ Week 6
 
 Week 7
 * [day 28 05 18. Sincronía y asincronía](https://github.com/Alienah/training-kairos/wiki/Day-05-28-2018---Sincron%C3%ADa-y-Asincron%C3%ADa)
+* [day 28 05 18. AJAX](https://github.com/Alienah/training-kairos/wiki/Day-05-28-2018---AJAX)
